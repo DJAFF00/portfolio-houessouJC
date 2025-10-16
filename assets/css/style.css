@@ -1,0 +1,345 @@
+/* General Body Styles */
+body {
+    font-family: 'Fira Code', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Programmer font */
+    line-height: 1.6;
+    color: #e0e0e0; /* Light gray text for dark background */
+    background-color: #1a1a2e; /* Dark background */
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: #16213e !important; /* Slightly lighter dark blue */
+    border-bottom: 3px solid #0f3460; /* Darker accent color */
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #e94560 !important; /* Accent color for brand */
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    color: #e0e0e0 !important;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #e94560 !important; /* Highlight on hover/active */
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(22, 33, 62, 0.8), rgba(22, 33, 62, 0.8)), url('../images/background_programming.jpg') no-repeat center center/cover;
+    height: 100vh;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+    background-size: 110% 110%; /* Make background slightly larger to allow movement */
+    animation: backgroundPan 20s linear infinite alternate; /* Apply animation */
+}
+
+@keyframes backgroundPan {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
+}
+
+.hero-section h1 {
+    font-size: 4.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #e94560;
+}
+
+.hero-section .lead {
+    font-size: 1.85rem;
+    color: #b0b0b0;
+}
+
+.hero-section .btn-primary {
+    background-color: #e94560;
+    border-color: #e94560;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.hero-section .btn-primary:hover {
+    background-color: #ba374d;
+    border-color: #ba374d;
+}
+
+/* Section Padding */
+section {
+    padding: 80px 0;
+    background-color: #1a1a2e; /* Consistent dark background */
+    color: #e0e0e0;
+}
+
+section h2 {
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+    color: #e94560; /* Accent color for headings */
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+    height: 4px;
+    width: 80px;
+    background-color: #0f3460; /* Darker accent line */
+    border-radius: 2px;
+}
+
+/* About Section */
+#about p {
+    font-size: 1.1rem;
+    color: #b0b0b0;
+}
+
+.profile-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #0f3460;
+    box-shadow: 0 0 15px rgba(233, 69, 96, 0.5);
+    margin-bottom: 20px;
+}
+
+/* Services Section */
+#services {
+    background-color: #0f3460; /* Different dark shade for contrast */
+}
+
+.service-item {
+    background-color: #16213e;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    min-height: 250px; /* Ensure consistent height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.service-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    background-color: #1a1a2e;
+}
+
+.service-item h3 {
+    color: #e94560;
+    margin-bottom: 15px;
+    font-size: 1.85rem;
+}
+
+.service-item p {
+    color: #b0b0b0;
+    text-align: center;
+}
+
+/* Projects Section */
+.project-card {
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #16213e;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.project-card img {
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 2px solid #0f3460;
+}
+
+.project-card .card-title {
+    color: #e94560;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.project-card .card-text {
+    color: #b0b0b0;
+}
+
+.project-card .btn-outline-primary {
+    color: #e94560;
+    border-color: #e94560;
+}
+
+.project-card .btn-outline-primary:hover {
+    background-color: #e94560;
+    color: #fff;
+}
+
+/* Testimonials Section */
+#testimonials {
+    background-color: #0f3460; /* Consistent with services section */
+}
+
+#testimonials .carousel-item {
+    padding: 20px;
+}
+
+.testimonial-item {
+    background-color: #16213e;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    padding: 40px;
+}
+
+.testimonial-item p {
+    font-size: 1.2rem;
+    color: #b0b0b0;
+}
+
+.testimonial-item .fw-bold {
+    color: #e94560;
+    font-size: 1.1rem;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #e94560;
+    border-radius: 50%;
+    padding: 15px;
+}
+
+/* Contact Section */
+#contact .form-label {
+    font-weight: 600;
+    color: #e0e0e0;
+}
+
+#contact .form-control {
+    background-color: #16213e;
+    border: 1px solid #0f3460;
+    color: #e0e0e0;
+}
+
+#contact .form-control:focus {
+    background-color: #1a1a2e;
+    border-color: #e94560;
+    box-shadow: 0 0 0 0.25rem rgba(233, 69, 96, 0.25);
+}
+
+#contact .btn-primary {
+    background-color: #e94560;
+    border-color: #e94560;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+#contact .btn-primary:hover {
+    background-color: #ba374d;
+    border-color: #ba374d;
+}
+
+#contact a {
+    color: #e94560;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #16213e !important;
+    color: #e0e0e0;
+    padding: 25px 0;
+    font-size: 0.95rem;
+    border-top: 3px solid #0f3460;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .hero-section h1 {
+        font-size: 3.5rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1.5rem;
+    }
+
+    section h2 {
+        font-size: 2.2rem;
+    }
+
+    .service-item,
+    .project-card {
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1.2rem;
+    }
+
+    section {
+        padding: 50px 0;
+    }
+
+    section h2 {
+        font-size: 1.8rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+    }
+
+    .testimonial-item {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1rem;
+    }
+
+    section h2 {
+        font-size: 1.5rem;
+    }
+
+    .service-item,
+    .project-card {
+        min-height: auto;
+    }
+}
